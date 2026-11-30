@@ -13,3 +13,7 @@ A simple project to manage student information.
 - HTML
 - CSS
 - JavaScript
+## Project Information
+
+This is a Student Management System project.
+It is created to demonstrate GitHub collaboration.
